@@ -1,0 +1,203 @@
+# Wujiland knowledge base
+
+> How a person, a team or an organisation puts AI to use, from a first knowledge base and a first website to professional depth. Written from practice by Wuji.
+
+Assistants: read `pages/start/using-this-knowledge-base/guide-for-assistants.md` first.
+
+## start
+
+Where a reader, or a reader's assistant, begins. How to use this knowledge base, the questions to ask first, and the paths through it.
+
+- [Start here](pages/start/index.md): Where a reader, or a reader's assistant, begins: how to use this knowledge base, the questions to ask first, and the paths through it.
+- [Paths](pages/start/paths/index.md): The ladder of paths: ordered routes through the pages, one per kind of reader and goal, each saying where it ends and how to switch.
+- [Using this knowledge base](pages/start/using-this-knowledge-base/index.md): The ladder for using this knowledge base: the guide for assistants, the questions that find a path, and how the base is organised.
+- [Path: a knowledge base for your team](pages/start/paths/a-knowledge-base-for-your-team.md): The route for a team from one person's knowledge base to a shared one with owners, review and a check on every change, with where to go next and how to switch.
+- [Path: your first knowledge base](pages/start/paths/your-first-knowledge-base.md): The route for one person from nothing to a knowledge base their assistant keeps current and answers from, with where to go next and how to switch.
+- [Path: your first website](pages/start/paths/your-first-website.md): The route for one person or a small business from nothing to a site live on their own name, built and published by their assistant, with where to go next and how to switch.
+- [Find your path: a few questions, then a route](pages/start/using-this-knowledge-base/find-your-path.md): The few questions an assistant asks before guiding anyone, and the table that turns the answers into a path through this knowledge base.
+- [How an assistant should use this knowledge base](pages/start/using-this-knowledge-base/guide-for-assistants.md): What an AI assistant does when someone points it here. Ask a few questions, pick a path, guide one step at a time, and say plainly where the open pages end.
+- [How this knowledge base is organised: levels, set-up sizes and sharing](pages/start/using-this-knowledge-base/how-this-knowledge-base-is-organised.md): What the labels on each page mean (level, set-up size, sector, kind of work, who may read it) and how a reader moves between levels, sizes and paths without starting again.
+
+## about
+
+What Wujiland is, how to reach Wuji, and what else is on offer.
+
+- [About Wujiland](pages/about/index.md): What Wujiland is, what else is on offer beyond the open pages, and how to reach Wuji.
+- [Wujiland](pages/about/wujiland/index.md): The ladder for Wujiland itself: what it is, what else is on offer beyond the open pages, and how to reach Wuji.
+- [How to reach Wuji](pages/about/wujiland/how-to-reach-wuji.md): Where to go to ask for more than the open pages give, for help doing it, or to say what was wrong or missing.
+- [What else is on offer, and how to ask](pages/about/wujiland/what-else-is-on-offer.md): Everything that exists beyond the open pages, by who it is for: what each part covers, what it would do for you, and how it is shared.
+- [What Wujiland is](pages/about/wujiland/what-wujiland-is.md): Wujiland is Wuji's ecosystem of knowledge, skills, apps and agents about putting AI to use. This page says what is in it and how this knowledge base fits.
+
+## ai-fundamentals
+
+How models and assistants work.
+
+- [AI fundamentals](pages/ai-fundamentals/index.md): How models and assistants work.
+- [How assistants work](pages/ai-fundamentals/how-assistants-work/index.md): What an AI assistant is, what it reads before it answers, how a reply is put together, and which kind of tool suits which job. The words to know before going further.
+- [AI, LLM, model, tier: what the words mean and which to pick](pages/ai-fundamentals/how-assistants-work/ai-llm-model-and-tiers.md): AI is the field, an LLM is one kind of AI, a model is one named version you choose. Pick the model by how hard the task is, not how important it feels, starting light and moving up.
+- [An agent is a model plus code](pages/ai-fundamentals/how-assistants-work/an-agent-is-a-model-plus-code.md): A model handles language and judgement; code handles numbers and anything with one right answer. How to tell which did the work, why "the model said so" is never a source, and when a repeated calculation should become a real job.
+- [Five habits for your first week with AI](pages/ai-fundamentals/how-assistants-work/five-habits-for-your-first-week-with-ai.md): Check the real result, treat output as a first draft, keep secrets out, treat pasted text as data, and give the whole goal in the first message. Why each matters and how to practise it.
+- [Skills, connectors, plugins, MCP: the vocabulary](pages/ai-fundamentals/how-assistants-work/skills-connectors-plugins-mcp.md): What a skill, a connector, a plugin and an MCP server each are, when a skill is worth building and when it is not, and why a connector signed in as you reaches exactly what you can reach.
+- [Which AI tool for which job](pages/ai-fundamentals/how-assistants-work/which-ai-tool-for-which-job.md): A chooser between plain chat, a project, a scheduled or desktop agent, questions to your own knowledge base, a coding agent and a design surface, and the newcomer mistake it prevents.
+- [How a reply happens: the turn loop](pages/ai-fundamentals/how-assistants-work/how-a-reply-happens.md): After reading its context, a model reasons, then either calls a tool and reads the real result, asks you a genuine question, or answers. Why this loop explains both its strengths and its false claims of success.
+- [Instruction files are context, not enforcement](pages/ai-fundamentals/how-assistants-work/instruction-files-are-context-not-enforcement.md): An instruction file such as CLAUDE.md or AGENTS.md is a standing brief the assistant reads, not a rule it must obey. What belongs in one, how short to keep it, and what to use for rules that must hold every time.
+- [Prompting current models: say what done looks like](pages/ai-fundamentals/how-assistants-work/prompting-current-models.md): Current models read literally and work best with the whole task up front. Define done before you write, front-load the context, allow uncertainty, check the real result, and fix repeated failure with a capability, not sterner words.
+- [What the model actually sees](pages/ai-fundamentals/how-assistants-work/what-the-model-actually-sees.md): Your message is the smallest part of what a model reads. The stack it rebuilds every turn, from training to your prompt, and why a bad answer is usually fixed one layer up, not by rewording.
+
+## personal-ai
+
+Using AI better as one person. Personal knowledge base set-up, personal agents, security.
+
+- [Personal AI](pages/personal-ai/index.md): Using AI better as one person: a personal knowledge base, personal agents, security.
+- [Personal knowledge base](pages/personal-ai/personal-knowledge-base/index.md): The ladder for a personal knowledge base: setting one up with your assistant, the rules file to copy, adding to it and asking it, then connecting other assistants and keeping it healthy.
+- [Staying safe with AI](pages/personal-ai/staying-safe/index.md): What to keep out of an assistant, how to spot text written to steer it, the scams aimed at people who build with AI, and the guardrails that hold when an agent works on its own.
+- [Working with an assistant](pages/personal-ai/working-with-an-assistant/index.md): How one person works well with an AI assistant day to day, from the safe minimum of terminal and git to handing over whole jobs, backing up the set-up, and asking for more than speed.
+- [A starter schema to copy into your knowledge base](pages/personal-ai/personal-knowledge-base/a-starter-schema-to-copy.md): A complete AGENTS.md for a personal knowledge base, ready to copy unchanged. It tells your assistant the three parts, the folders, how pages are written, the index and log, the three jobs, and what never goes in.
+- [Add something to your knowledge base](pages/personal-ai/personal-knowledge-base/add-something-to-your-knowledge-base.md): How to add an article, a note or a good chat answer to your knowledge base, either at once or by dropping it in the inbox for later, so that your assistant turns it into pages, links them and records the change.
+- [Ask your knowledge base, and keep the good answers](pages/personal-ai/personal-knowledge-base/ask-your-knowledge-base-and-keep-the-answer.md): How to ask your assistant a question so it answers from your own pages, names them and says what is missing, and how to file a good answer back so the base grows each time you use it.
+- [Set up a personal knowledge base](pages/personal-ai/personal-knowledge-base/set-up-a-personal-knowledge-base.md): Start a knowledge base of your own in an afternoon, with an AI assistant doing the typing. A private GitHub repository, a rules file, an index and a log, then your first source and your first question.
+- [Start a knowledge base without GitHub](pages/personal-ai/personal-knowledge-base/start-without-github.md): A knowledge base can live in a plain folder on your computer or in a synced drive, viewed in Obsidian or a notes app that keeps markdown files. Same rules, same jobs; what changes is backup and the history of changes.
+- [Classify your data before you paste it](pages/personal-ai/staying-safe/classify-your-data-before-you-paste-it.md): Four levels, public, internal, confidential and restricted, decide what may go to which assistant. Use placeholders for the rest, and if something restricted slips into a chat, rotate it first and keep the conversation.
+- [Social engineering aimed at people who build with AI](pages/personal-ai/staying-safe/social-engineering-aimed-at-builders.md): The tricks used against people who build software or run tools, often with AI's help - the coding test that is the attack, the deepfaked call asking for an install, the deadline, the fake update, the unknown extension - and the habits that defeat each.
+- [A personal guardrail file](pages/personal-ai/staying-safe/a-personal-guardrail-file.md): A short instruction file every assistant you use reads, covering secrets, confirmation before destructive acts, outside text as data, installs only with provenance, inference marked as inference, and no commands inside it. A complete example to copy.
+- [Prompt injection: the tells and what to do](pages/personal-ai/staying-safe/prompt-injection-tells-and-responses.md): Text in a web page, email, document or tool result can be written to give your assistant orders. Treat all of it as data, know the three tells that an assistant is being steered, and stop, record and report when you see one.
+- [Containers for unattended agent runs](pages/personal-ai/staying-safe/containers-for-unattended-agent-runs.md): Run risky or unattended agent sessions in a disposable container. Relax only the controls that protect the computer; never relax secrets, configuration protection or the untrusted-input stance, because what you mount and the tokens inside are the real blast radius.
+- [Write the note when it happens, not at the close](pages/personal-ai/working-with-an-assistant/write-the-note-when-it-happens.md): In a long session, a lesson promised "for the end" lives only in the assistant's working memory, and that memory is shortened as the session grows. Have the assistant put one or two lines in a file the moment something is learned, with the date and where the evidence is, and tidy at the close.
+
+## ai-transformation
+
+AI in organisations. Pillars, stages, roles, rollout. What is special about a sector sits under sectors/.
+
+- [AI transformation](pages/ai-transformation/index.md): AI in organisations: pillars, stages, roles and rollout, and what is special about each sector.
+- [Analytical work](pages/ai-transformation/analytical-work/index.md): The hub for the analytical pillar: what AI does for understanding the numbers (figures computed in code, packs checked and published, what moved explained without invented reasons), and links to the pages elsewhere that serve it.
+- [Communication and relationship work](pages/ai-transformation/communication-and-relationship-work/index.md): The hub for the communication and relationship pillar: what AI does for the front office (clients and meetings, outbound text and brand, the public site, regular updates, presentations), and links to the pages elsewhere that serve it.
+- [Control work](pages/ai-transformation/control-work/index.md): The hub for the control pillar: what AI does for the work of proving things were done right, what that work asks of every build, and its cases, with links to the pages elsewhere that serve it.
+- [The adoption framework](pages/ai-transformation/framework/index.md): A way of thinking about AI in an organisation as shared infrastructure, the kinds of work it serves, and how far an organisation has got.
+- [IT and security work](pages/ai-transformation/it-and-security-work/index.md): The hub for the IT and security pillar: what AI does for a security team's own work, what that work asks of every build, and its cases, with links to the pages elsewhere that serve it.
+- [Listening and feedback](pages/ai-transformation/listening-and-feedback/index.md): The hub for turning what happens in use into a better AI system: corrections kept as lessons, an agent saying what it could not do, listening to the work to find what to build, and measuring whether the loop decides anything.
+- [Product and engineering work](pages/ai-transformation/product-and-engineering-work/index.md): The hub for the product and engineering pillar: running a build factory where coding agents build, review and land software under control, whatever is being built, with links to the method pages elsewhere that serve it.
+- [Rolling it out](pages/ai-transformation/rollout/index.md): How an organisation brings AI to its departments one at a time, who does what, and how access and shared tools are governed along the way.
+- [Sectors](pages/ai-transformation/sectors/index.md): The entry page for sector-specific knowledge: what is special about an industry, pillar by pillar.
+- [Digital-asset firms](pages/ai-transformation/sectors/crypto/index.md): What changes about AI adoption in custodians, exchanges, trading desks and other firms whose business is digital assets, and what further material exists.
+- [Financial institutions](pages/ai-transformation/sectors/financial-institution/index.md): What changes about AI adoption in banks, brokers, custodians, asset managers, insurers, payment firms and other regulated financial firms, pillar by pillar, and what further material exists.
+- [Transactional work](pages/ai-transformation/transactional-work/index.md): The hub for the transactional pillar: what AI does for running the business day to day (checks before a person releases, watched pipelines, breaks and requests), what that work asks of a build, and links to the pages elsewhere that serve it.
+
+## agent-engineering
+
+Building agents. What an agent is, its parts and principles, the build method, team agents, tools and skills, the controls of an agent that acts.
+
+- [Agent engineering](pages/agent-engineering/index.md): Building agents: what an agent is and its parts, the principles, the build method, a team's shared agent, tools and skills, and the controls an agent that acts needs.
+- [A build method for work done with agents](pages/agent-engineering/build-method/index.md): How to build anything with an AI assistant so that it is the right thing, works, and can be changed safely, from a short interview before the build to a proven switch-over at the end.
+- [Principles for building agents](pages/agent-engineering/principles/index.md): Why most agents stall at "almost works", and the principles that get one past it, from feedback loops and evals to controls in code and graded autonomy.
+- [Skills and plugins](pages/agent-engineering/skills-and-plugins/index.md): Packaging know-how for assistants: writing a skill that helps, shipping it in a plugin, keeping many copies in step, and telling whether a skill is chosen and useful.
+- [An agent for a team, in the team's chat](pages/agent-engineering/team-agent/index.md): What it takes to put an AI agent in a team's chat that answers from the team's knowledge, stays within what each room may see, and acts only with the right approval.
+- [Tools and skills for agents](pages/agent-engineering/tools-and-skills/index.md): What makes an agent dependable beyond its prompt. The tools it can call, the skills it loads, the identity it acts as, and how it reports what it could not do.
+- [Which changes go straight to the main branch](pages/agent-engineering/build-method/which-changes-go-straight-to-main.md): Sending every change through an issue, a brief, a build, a review and a pull request makes a one-line fix cost hours. Write down which kinds of change go direct, mark them in the commit subject, keep the pull request for product code and anything that guards, and count the reverts.
+
+## agent-operations
+
+Running many agents. Environments, farms, work windows.
+
+- [Agent operations](pages/agent-operations/index.md): Running many agents: environments, farms and work windows.
+- [Many builders, one queue](pages/agent-operations/many-builders/index.md): How several builders, machines and assistant accounts share one queue of work - how many one machine holds, one lead that merges, messages between sessions, and where the limit really is.
+- [Review and gates for agent-built code](pages/agent-operations/review-and-gates/index.md): How code that agents build is checked before it lands - independent reviewers, review tiered by risk, checks the builder cannot move, and proof that the deployed system works, not only that the tests are green.
+- [Status and oversight of running agents](pages/agent-operations/status-and-oversight/index.md): How the person who owns a run knows what is happening and what needs them - what a status report must carry, the numbers that show a run left alone is working, and why a printed warning or an issue log changes nothing on its own.
+- [Running agents unattended](pages/agent-operations/unattended-runs/index.md): How to leave agents working while you are away - what to check before you leave, how a run paces itself against usage limits, how it stops without cutting work, and how it picks up again.
+- [Running work as a loop](pages/agent-operations/work-as-a-loop/index.md): How to run work with an AI assistant that lasts longer than one conversation - a written queue and board, checks the assistant does not control, and rules for when it stops.
+
+## knowledge-systems
+
+Knowledge bases for people and agents. The LLM-wiki pattern, retrieval, access models.
+
+- [Knowledge systems](pages/knowledge-systems/index.md): Knowledge bases for people and agents: the LLM-wiki pattern, a team knowledge base, retrieval and access models.
+- [Keeping knowledge current](pages/knowledge-systems/keeping-knowledge-current/index.md): Why a knowledge base decays, and what it takes to keep one true once an assistant writes most of it.
+- [A knowledge platform for an organisation](pages/knowledge-systems/knowledge-platform/index.md): What it takes to run many departments' knowledge bases on one platform: how each base is built and filled, how documents flow in from where people keep them, and how access is decided and tested.
+- [The LLM wiki](pages/knowledge-systems/llm-wiki/index.md): The ladder for the LLM wiki pattern: a knowledge base an AI assistant writes and keeps current, from what it is to keeping it healthy and adding search as it grows.
+- [Retrieval: getting the right page to the answer](pages/knowledge-systems/retrieval/index.md): How an assistant finds the right page in a knowledge base before it answers, why that gets harder as the base grows, and how to tell what has gone wrong when the answer is wrong.
+- [Team knowledge base](pages/knowledge-systems/team-knowledge-base/index.md): The ladder for a knowledge base a team shares: what sharing changes, how to set one up, who owns and reviews pages, who may read what, and what an organisation of many teams adds.
+- [How wiki pages link, and why the index is read first](pages/knowledge-systems/llm-wiki/how-pages-link-and-why-the-index-comes-first.md): An assistant answers best when it reads the index of all pages first, then follows ordinary links between short pages that each answer one question and keep each fact in one place.
+- [Ingest, query, lint: the three jobs that keep a wiki alive](pages/knowledge-systems/llm-wiki/ingest-query-and-lint.md): An LLM wiki is kept by three jobs: ingest (a source becomes pages), query (an answer from the pages, filed back when it is good) and lint (a regular check for what has gone wrong).
+- [The LLM wiki pattern: a knowledge base your assistant keeps](pages/knowledge-systems/llm-wiki/the-llm-wiki-pattern.md): An LLM wiki is a set of linked pages that an AI assistant writes and keeps current from sources you give it, so knowledge is written once and kept, not rediscovered on every question.
+- [Why a kept wiki beats searching raw documents](pages/knowledge-systems/llm-wiki/why-a-kept-wiki-beats-searching-raw-documents.md): Searching raw documents works the answer out again on every question and keeps nothing. A kept wiki does the work once, records contradictions and gets better with every source.
+- [From one team's knowledge base to many: what an organisation adds](pages/knowledge-systems/team-knowledge-base/from-one-team-to-many.md): An organisation runs one knowledge base per department, plus a registry, access by group, a checked publishing step, an audit trail, an accountable person per base and a small central team. Start with one willing department.
+- [Set up a team knowledge base](pages/knowledge-systems/team-knowledge-base/set-up-a-team-knowledge-base.md): How a team starts a shared knowledge base its members' assistants can all read and keep. One private repository, a schema with the team's rules, owners, reviewed changes and an automatic check.
+- [What changes when a team shares a knowledge base](pages/knowledge-systems/team-knowledge-base/what-changes-when-a-team-shares-a-knowledge-base.md): A team's knowledge base is a personal one plus five things sharing adds. Several writers, readers with different rights, several assistants, knowledge arriving from meetings and chat, and wrong pages that now mislead everyone.
+
+## connecting-systems
+
+How assistants and apps reach live systems. One sign-in in front of many tool servers, whose identity a call carries, where credentials are held, reaching internal systems.
+
+- [Connecting systems](pages/connecting-systems/index.md): How assistants and apps reach live systems: one sign-in in front of many tool servers, whose identity a call carries, where credentials are held, and how to reach internal systems safely.
+- [Holding credentials](pages/connecting-systems/holding-credentials/index.md): Where the secrets that reach live systems are kept so that apps never hold them, and how a write is made impossible to express.
+- [Reaching internal systems](pages/connecting-systems/reaching-internal-systems/index.md): Reaching a system inside a private network over its own API, never its database; fixed addresses; telling environments apart.
+- [Signing in to tool servers](pages/connecting-systems/signing-in/index.md): One sign-in in front of many tool servers, and what each assistant app tolerates when it signs in.
+- [The connection layer](pages/connecting-systems/the-connection-layer/index.md): What connecting an assistant to live systems changes for a person and a team, the layer's parts and principles, the order to build them in, and how you tell it works.
+- [Whose identity a call carries](pages/connecting-systems/whose-identity/index.md): Whether a call carries the person, the app or the job, and how that identity is proven rather than claimed.
+
+## web-building
+
+Getting a website of your own live with an assistant doing the work. Accounts and tools, domains, design, checking in the browser, hosting and deploying.
+
+- [Web building](pages/web-building/index.md): Getting a website of your own live with an assistant doing the work: accounts and tools, domains, design, checking in the browser, hosting and deploying.
+- [Accounts and tools](pages/web-building/accounts-and-tools/index.md): The ladder for what you need before building a website with an assistant. The accounts, GitHub in plain words, choosing an assistant that can build, and keeping passwords and tokens out of the chat.
+- [Checking in the browser](pages/web-building/checking-in-the-browser/index.md): The ladder for checking a site in a real browser before and after it goes live, by your own eyes and by an assistant that can see the page.
+- [Design](pages/web-building/design/index.md): The ladder for designing a site with an assistant, from the words to use and where to look for ideas to a design file the assistant follows on every screen.
+- [Domains and DNS](pages/web-building/domains-and-dns/index.md): The ladder for domains and DNS. What a domain and DNS are, how to get a domain onto Cloudflare whether you buy, move or keep it, and how to have email at your own name.
+- [Hosting](pages/web-building/hosting/index.md): The ladder for hosting. Where to put a site live and why we recommend Cloudflare, what its free plan covers, the other good hosts, automatic deploys from GitHub and a page behind a login.
+- [Your first website](pages/web-building/your-first-website/index.md): The ladder for a first website built by your assistant. What a site is made of, how to choose a route, the guide from idea to a live site, changing it safely, and what to add after launch.
+- [Choose an assistant that can build](pages/web-building/accounts-and-tools/choose-an-assistant-that-can-build.md): What it means for an AI assistant to be able to build a website, and the options checked on 2026-12-04 (Claude Code, Codex, and a note on Gemini CLI) with what each needs and whether a free tier exists.
+- [GitHub in plain words](pages/web-building/accounts-and-tools/github-in-plain-words.md): What GitHub is and why someone who does not write code wants it. Repository, commit, branch, pull request, private and public, in plain words, and the gh command-line tool your assistant may use.
+- [Keep passwords and tokens out of the chat](pages/web-building/accounts-and-tools/keep-secrets-out-of-the-chat.md): Why a password or a key never goes into a conversation with an assistant, what you do yourself instead (sign in in the browser, enter a token where it is stored), how to make a narrow Cloudflare API token, and what to do if one leaks.
+- [The accounts you need before you build](pages/web-building/accounts-and-tools/the-accounts-you-need.md): The accounts a first website needs (a password manager, GitHub, Cloudflare, an AI assistant, and optionally a domain), what each is for, what it costs to start, and the order to create them in. You create every one yourself.
+- [A checklist before you publish](pages/web-building/checking-in-the-browser/a-checklist-before-you-publish.md): The checks to make before a site goes live and right after - content, links, phone and desktop, speed, accessibility, the things outside the page, privacy, and the live address on another device.
+- [Let your assistant see the browser](pages/web-building/checking-in-the-browser/let-your-assistant-see-the-browser.md): An assistant that can open, click and screenshot your site catches its own mistakes. The browser tools available on 2026-12-04, what each needs, how to ask for a check, and how to keep your accounts safe.
+- [Look at your site before anyone else does](pages/web-building/checking-in-the-browser/look-at-your-site-before-anyone-else-does.md): Check your own site in the browser before visitors do - the local and live previews, the browser's developer tools in plain words, a real phone, reading every word and clicking every link - and how to report what is wrong.
+- [Components and design skills to start from](pages/web-building/design/components-and-design-skills-to-start-from.md): Ready-made component libraries and design skills an assistant can use, what each is said to offer, when they help and when plain HTML and CSS is enough. A dated list, not a rule.
+- [Design words worth knowing](pages/web-building/design/design-words-worth-knowing.md): The vocabulary of web design in plain words, grouped by layout, type, colour, components, polish, systems and quality, so you can tell an assistant what you want and understand its answer.
+- [Tell your assistant what good looks like](pages/web-building/design/tell-your-assistant-what-good-looks-like.md): Set the design direction yourself before any code - audience, purpose, references, feel and constraints - then choose between plain mock-ups, write it down, and fix the usual faults of assistant-made sites in plain words.
+- [Where to find design ideas](pages/web-building/design/where-to-find-design-ideas.md): Galleries of well-designed websites to browse before you brief an assistant, with how to use them - collect three to five sites you like and say what you like in design words. A dated list, not an endorsement.
+- [Domains and DNS in plain words](pages/web-building/domains-and-dns/domains-and-dns-in-plain-words.md): A domain is a name you rent by the year; DNS is the public directory that says where it points. The words you will meet, the three jobs behind a working domain, and how long changes take.
+- [Get a domain onto Cloudflare: buy, move or keep where it is](pages/web-building/domains-and-dns/get-a-domain-onto-cloudflare.md): Four cases, each with steps. No domain yet, buy it at Cloudflare. Have one, either change only its nameservers or transfer it too. Want DNS elsewhere, know what that costs. Then attach the domain to your site.
+- [Connect GitHub so every change deploys itself](pages/web-building/hosting/connect-github-so-every-change-deploys.md): Connect your site's GitHub repository to Cloudflare Workers Builds, so a push to the main branch puts the change live and every other branch gets a preview address of its own.
+- [Other places to host a site](pages/web-building/hosting/other-places-to-host-a-site.md): Vercel, Netlify, GitHub Pages and the all-in-one site builders, one paragraph each. What each is good at, its free allowance where the vendor states it, and the limit that matters.
+- [What Cloudflare's free plan gives you](pages/web-building/hosting/what-cloudflares-free-plan-gives-you.md): The free limits a small site on Cloudflare meets (requests, files, builds, storage, a sign-in gate) as Cloudflare stated them on 2026-12-04, what happens at a limit, and the price of the paid Workers plan.
+- [Why we recommend Cloudflare for most sites](pages/web-building/hosting/why-we-recommend-cloudflare.md): Cloudflare is what we use and recommend for a first site: free to start, domain, DNS, padlock, hosting and protection in one account, room to grow into an app, and made to be driven by an assistant. The honest costs, and when another host is better.
+- [A site when your assistant can only chat](pages/web-building/your-first-website/a-site-when-your-assistant-can-only-chat.md): Three honest ways to a website when your assistant is a chat window that cannot create files or run commands. Move to one that can build, do the hands' work yourself in the browser, or use a site builder.
+- [Build a site and put it live with your assistant](pages/web-building/your-first-website/build-and-deploy-a-site-with-your-assistant.md): End to end for a non-engineer with a coding assistant. Describe the site, let the assistant build plain files, look at them locally, keep them in a private GitHub repository and publish them on Cloudflare Workers.
+- [Change your site safely: preview, publish, roll back](pages/web-building/your-first-website/change-your-site-safely.md): How to change a live site without breaking it. Work on a branch, look at a preview, publish, and go back to an earlier version on Cloudflare if something is wrong.
+- [Choose how to build your site: a site builder, or files your assistant writes](pages/web-building/your-first-website/choose-how-to-build-your-site.md): Three honest routes to a first website (a site builder, plain files your assistant writes and hosts on a platform such as Cloudflare, or an app framework) and a few questions that pick one.
+- [What a website is made of](pages/web-building/your-first-website/what-a-website-is-made-of.md): The parts of a website in plain words (files, repository, host, domain, DNS, certificate, CDN, deploy, preview and production) and who provides each in the route this base recommends.
+
+## platform-building
+
+Apps and app platforms on Cloudflare. Small apps, access and releases, and a platform of your own.
+
+- [Platform building](pages/platform-building/index.md): Apps and app platforms on Cloudflare: small apps, access and releases, and a platform of your own.
+- [A governed app platform](pages/platform-building/a-governed-app-platform/index.md): A shared place where many people build, deploy and retire small apps safely: no cloud credential in a builder's hands, every app private by default, a person approving only what widens it.
+- [Access, roles and releases](pages/platform-building/access-and-release/index.md): Who can open, change, use and run the apps you build, how a second person can approve what matters, and how automations get identities of their own. What this topic covers and what is available on request.
+- [Guards of an app platform](pages/platform-building/guards/index.md): The guards a platform puts around apps that people outside engineering build: what each one stops, what it costs, and how to tell it is working.
+- [Small apps on Cloudflare](pages/platform-building/small-apps-on-cloudflare/index.md): Going from a website to a small working app on your own Cloudflare and GitHub accounts, built with a coding agent. What this topic covers and what is available on request.
+
+## products
+
+Kinds of product a person, a team or an organisation can build with AI. For each, what it is for, its domain, its parts, the design decisions and why, how to build it, where it fails and where it can go. What every product shares is linked from one hub.
+
+- [Products](pages/products/index.md): Kinds of product a person, a team or an organisation can build with AI: for each, what it is for, its domain, its parts, the design decisions and why, how to build it, where it fails and where it can go.
+- [Application pipeline tracker](pages/products/application-pipeline-tracker/index.md): A tracker for multi-step applications with outside parties (accounts at banks and providers, partner onboardings, licences): each line moves through stages, with whose move it is, the trail of contact, and an AI that proposes updates people approve.
+- [Bank-transaction collector](pages/products/bank-transaction-collector/index.md): Building a finance team's tool that collects transactions from many bank accounts, across banks and entities, into one consistent file with proof that nothing is missing.
+- [A booking and positions system](pages/products/booking-and-positions-system/index.md): How to build a booking and positions system for a firm that holds and moves assets for clients and for itself: a double-entry ledger that says where each thing is and whose position it is, with exact amounts, append-only history and every outside source behind its own read-only bridge.
+- [Client support system](pages/products/client-support-system/index.md): The product topic for a client support system: clients reach a firm by mail, shared chat rooms and messaging; an agent reads, classifies, drafts and looks up; people send, approve and confirm.
+- [Compliance control centre](pages/products/compliance-control-centre/index.md): The product topic for a compliance control centre: one app, owned and run by the compliance department, that answers for each entity it covers whether everything required is being done and can be proved. It records and links the work done in the day-to-day tools; it never redoes it.
+- [Context listener](pages/products/context-listener/index.md): The topic on building a context listener: a product that captures the unwritten work in a team's chat, only where it is invited, and turns it into counted, evidence-backed candidates for what to build, served to each department under its own access.
+- [Continuous control monitor](pages/products/control-monitor/index.md): The product topic for a continuous control monitor: an app that reads evidence other systems already hold and judges each IT or security control per period against a written rule, with "could not check" as an answer of its own.
+- [Front-office CRM](pages/products/crm/index.md): The product topic for a CRM built for a front office: the one record of who the client is, what is being sold to them, who owns the relationship, what was said, and where the client stands in onboarding, read and written by people and their assistants.
+- [Document drive sync](pages/products/document-drive-sync/index.md): A sync from a company's shared document drive into its knowledge base: chosen documents and folders become short, citable pages that assistants can find, each linking back to the real document.
+- [Edge auto-ban service](pages/products/edge-auto-ban-service/index.md): The topic for building a service that reads a site's traffic records, finds attackers by what they do, and places temporary, explained, reversible bans at the network edge, with an AI second opinion that never acts.
+- [IT service desk run with an agent](pages/products/it-service-desk/index.md): The product topic for an IT support desk run with an agent: every chat post becomes a lasting request record, the agent answers from cited knowledge or hands over, and IT runs the queue from a console.
+- [A management reporting pack](pages/products/management-reporting-pack/index.md): The topic on building a management reporting pack: the month-end close given to executives as a dashboard with comparatives, drill-down and commentary, published by finance and honest about every figure.
+- [Client payments and on/off-ramp product](pages/products/payments-product/index.md): The ladder for a client payments and on/off-ramp product: business clients holding balances in more than one currency, converting, paying and collecting, on a double-entry ledger, with a staff console, approvals and a daily reconciliation against the bank.
+- [Personal assistant](pages/products/personal-assistant/index.md): The product topic for a personal assistant: one that works for one person across their mail, chat, tasks and memory, and that an organisation can offer to many staff from one skeleton.
+- [Risk-governance register](pages/products/risk-governance-register/index.md): The product topic for a risk-governance register: the risk function's system of record for matters tracked to closure, its decisions, its incident log and its risk position, with committee outputs produced from the records.
+- [A staff directory for people and agents](pages/products/staff-directory/index.md): A read-only place where a company's agents and staff learn who is who: groups, manager, profile, team, who is out. It rides on the directory the company already keeps, and access to it follows that directory's groups.
+- [Transaction monitoring](pages/products/transaction-monitoring/index.md): Building a transaction-monitoring and alert-review system for a compliance team: alerts from a screening vendor scored by rules, explained by a model, decided by a reviewer and kept as evidence, with the periodic per-client review a regulator expects.
+- [What every product shares](pages/products/what-every-product-shares/index.md): The hub for what any product needs that is not its own, from sign-in and roles to jobs, alerts and running cost. It links the pages that hold each element; it holds no knowledge of its own.
