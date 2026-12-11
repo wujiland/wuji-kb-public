@@ -33,14 +33,16 @@ Pages marked "members" will open to people who sign up; sign-up is not open yet.
 
 - **The front door to this kind of work:** what changes when agents build, the one rule under a
   factory that stays in control, and where to start as one person, a team or an organisation.
-- **What a factory is worth and what it costs:** what changes in pace and in the owner's time, rounded
-  figures from real builds, and the bills nobody plans for: tokens, attention, review and keeping the
-  guidance short.
+- **What a factory is worth and what it costs:** what changes in pace and in the owner's time, in rounded
+  orders of size, and the bills nobody plans for: tokens, attention, review and keeping the guidance
+  short.
 - **The parts, and how much of them you need:** every part of the line with what it does, what it stops
   and what it costs, and the difference between a straightforward app and a build where money, client
   data or a regulator is involved.
-- **Measures:** the signals that a factory is working, and a plain list of what nobody has measured yet.
-- **At smaller sizes:** the few habits that carry down to one person with a coding agent, and what a
+- **Measures:** the signals that a factory is working, and the three measures to start keeping on the
+  first day.
+- **At smaller sizes:** the few habits that carry down to one person with a coding agent, the half-hour
+  way to stop your agent changing its own checks, a one-afternoon test of your own reviewer, and what a
   small team adds for its first loop.
 - **Four real builds:** a build where every change waits for a person's yes, a ticket loop and the outside
   audit that should come before it, many agent sessions building behind a single approver, and our own

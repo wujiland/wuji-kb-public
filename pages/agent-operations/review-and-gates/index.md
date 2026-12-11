@@ -7,7 +7,7 @@ audience: team
 pillar: [product-engineering]
 sector: any
 exposure: public
-updated: 2026-12-09
+updated: 2026-12-11
 tags: [index, agent-operations, review-and-gates, product-engineering-work]
 ---
 
@@ -29,12 +29,13 @@ Nothing on this topic is open yet.
 - How to keep a reviewer independent of the agent that built the change, and how much independence each
   kind of approval needs.
 - A method for measuring a model reviewer on past changes with known defects before you rely on it, and
-  what such a measurement has found.
+  what such a measurement can show; at one person's size, a one-afternoon test of your own reviewer.
 - How to tier review and the human gate by what a change touches, with rules that stop review rounds
   spiralling and a cadence for architecture reviews.
 - Where to put the fix for a recurring mistake so the next builder cannot repeat it: architecture, types,
   lints, tests, written rules, review.
-- How to design gates an agent cannot move: credentials, scanner settings, required checks and budgets.
+- How to design gates an agent cannot move: credentials, scanner settings, required checks and budgets;
+  and the half-hour way for one person to stop their agent changing its own checks.
 - Why green checks are not a working system, and what proves one: end-to-end paths, an independent
   expected-answer check, outside monitoring and a person's look at the screen.
 - Why serious defects gather between tickets, and the review rules and tests that catch them.

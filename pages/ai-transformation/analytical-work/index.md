@@ -42,9 +42,10 @@ No page of this topic is open yet.
   question about numbers with a coding agent, and keeping a record of recurring causes current.
 - **Measures:** the signals that show a report is read and believed, each with what it catches.
 - **Real builds:** a finance team's packs, two dashboards, two drafted notes, a one-off check of a figure
-  and a researched benchmark, each with what held, what failed and what we would do instead.
-- **At smaller sizes:** habits for one person checking figures in their own sheet, and a monthly routine
-  for a team of a few people.
+  and a researched benchmark, each with what was chosen, what was turned down and what it taught.
+- **At smaller sizes:** habits for one person checking figures in their own sheet, a monthly routine
+  for a team of a few people, and a daily job that keeps a team's shared sheet current without double
+  counting or a false shortfall.
 
 To ask about any of these, see [What else is on offer, and how to ask](../../about/wujiland/what-else-is-on-offer.md).
 

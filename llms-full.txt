@@ -2858,9 +2858,10 @@ No page of this topic is open yet.
   question about numbers with a coding agent, and keeping a record of recurring causes current.
 - **Measures:** the signals that show a report is read and believed, each with what it catches.
 - **Real builds:** a finance team's packs, two dashboards, two drafted notes, a one-off check of a figure
-  and a researched benchmark, each with what held, what failed and what we would do instead.
-- **At smaller sizes:** habits for one person checking figures in their own sheet, and a monthly routine
-  for a team of a few people.
+  and a researched benchmark, each with what was chosen, what was turned down and what it taught.
+- **At smaller sizes:** habits for one person checking figures in their own sheet, a monthly routine
+  for a team of a few people, and a daily job that keeps a team's shared sheet current without double
+  counting or a false shortfall.
 
 To ask about any of these, see [What else is on offer, and how to ask](../../about/wujiland/what-else-is-on-offer.md).
 
@@ -3142,14 +3143,16 @@ Pages marked "members" will open to people who sign up; sign-up is not open yet.
 
 - **The front door to this kind of work:** what changes when agents build, the one rule under a
   factory that stays in control, and where to start as one person, a team or an organisation.
-- **What a factory is worth and what it costs:** what changes in pace and in the owner's time, rounded
-  figures from real builds, and the bills nobody plans for: tokens, attention, review and keeping the
-  guidance short.
+- **What a factory is worth and what it costs:** what changes in pace and in the owner's time, in rounded
+  orders of size, and the bills nobody plans for: tokens, attention, review and keeping the guidance
+  short.
 - **The parts, and how much of them you need:** every part of the line with what it does, what it stops
   and what it costs, and the difference between a straightforward app and a build where money, client
   data or a regulator is involved.
-- **Measures:** the signals that a factory is working, and a plain list of what nobody has measured yet.
-- **At smaller sizes:** the few habits that carry down to one person with a coding agent, and what a
+- **Measures:** the signals that a factory is working, and the three measures to start keeping on the
+  first day.
+- **At smaller sizes:** the few habits that carry down to one person with a coding agent, the half-hour
+  way to stop your agent changing its own checks, a one-afternoon test of your own reviewer, and what a
   small team adds for its first loop.
 - **Four real builds:** a build where every change waits for a person's yes, a ticket loop and the outside
   audit that should come before it, many agent sessions building behind a single approver, and our own
@@ -3328,12 +3331,13 @@ No page of this topic is open yet.
 - **Change without breaking the day:** moving from an old system to a new one with no daily task
   dropped, keeping tools alive when the person who built them moves on, and the order in which an agent
   earns the power to act.
-- **Measures:** the numbers that show whether a check, a watcher or a tool earns its place.
-- **Eight real builds:** prechecks, a script estate, pipelines, bank data, a system replacement,
-  department agents and an agent that moves money, each with what held, what failed and what we would do
+- **The parts and the measures:** each piece of a build for routine work, what it stops and how it fails
+  quietly, and the numbers that show whether a check, a watcher or a tool earns its place.
+- **Real builds:** prechecks, a script estate, pipelines, bank data, a system replacement, department
+  agents and an agent that moves money, each with what was chosen, what it taught and what we would do
   instead.
-- **At smaller sizes:** first habits for one person using an assistant on routine work, and what a small
-  team adds when it shares the work.
+- **At smaller sizes:** first habits for one person using an assistant on routine work, what a small team
+  adds when it shares the work, and how a team switches a tool over without dropping a task.
 
 To ask about any of these, see [What else is on offer, and how to ask](../../about/wujiland/what-else-is-on-offer.md).
 
@@ -3692,12 +3696,13 @@ Nothing on this topic is open yet.
 - How to keep a reviewer independent of the agent that built the change, and how much independence each
   kind of approval needs.
 - A method for measuring a model reviewer on past changes with known defects before you rely on it, and
-  what such a measurement has found.
+  what such a measurement can show; at one person's size, a one-afternoon test of your own reviewer.
 - How to tier review and the human gate by what a change touches, with rules that stop review rounds
   spiralling and a cadence for architecture reviews.
 - Where to put the fix for a recurring mistake so the next builder cannot repeat it: architecture, types,
   lints, tests, written rules, review.
-- How to design gates an agent cannot move: credentials, scanner settings, required checks and budgets.
+- How to design gates an agent cannot move: credentials, scanner settings, required checks and budgets;
+  and the half-hour way for one person to stop their agent changing its own checks.
 - Why green checks are not a working system, and what proves one: end-to-end paths, an independent
   expected-answer check, outside monitoring and a person's look at the screen.
 - Why serious defects gather between tickets, and the review rules and tests that catch them.

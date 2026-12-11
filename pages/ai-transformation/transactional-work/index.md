@@ -40,12 +40,13 @@ No page of this topic is open yet.
 - **Change without breaking the day:** moving from an old system to a new one with no daily task
   dropped, keeping tools alive when the person who built them moves on, and the order in which an agent
   earns the power to act.
-- **Measures:** the numbers that show whether a check, a watcher or a tool earns its place.
-- **Eight real builds:** prechecks, a script estate, pipelines, bank data, a system replacement,
-  department agents and an agent that moves money, each with what held, what failed and what we would do
+- **The parts and the measures:** each piece of a build for routine work, what it stops and how it fails
+  quietly, and the numbers that show whether a check, a watcher or a tool earns its place.
+- **Real builds:** prechecks, a script estate, pipelines, bank data, a system replacement, department
+  agents and an agent that moves money, each with what was chosen, what it taught and what we would do
   instead.
-- **At smaller sizes:** first habits for one person using an assistant on routine work, and what a small
-  team adds when it shares the work.
+- **At smaller sizes:** first habits for one person using an assistant on routine work, what a small team
+  adds when it shares the work, and how a team switches a tool over without dropping a task.
 
 To ask about any of these, see [What else is on offer, and how to ask](../../about/wujiland/what-else-is-on-offer.md).
 
